@@ -27,10 +27,10 @@ def load_sound(path):
         print("Sound missing:", path)
         return None
 
-flap_sound = load_sound("sound/flap.mp3")
-swoosh_sound = load_sound("sound/swoosh.mp3")
-hit_sound = load_sound("sound/hit.mp3")
-die_sound = load_sound("sound/die.mp3")
+flap_sound = load_sound("flap.mp3")
+swoosh_sound = load_sound("swoosh.mp3")
+hit_sound = load_sound("hit.mp3")
+die_sound = load_sound("die.mp3")
 
 for s in [flap_sound, swoosh_sound, hit_sound, die_sound]:
     if s:
@@ -251,3 +251,4 @@ while running:
 
 pygame.quit()
 sys.exit()
+
